@@ -1,0 +1,8 @@
+name = "Tailored Tools"
+filename = "tailoredtools-0.1.19.jar"
+side = "both"
+
+[download]
+url = "https://github.com/hexagonelle/tailoredtools/raw/refs/heads/main/currentJar/tailoredtools-0.1.19.jar"
+hash-format = "sha256"
+hash = "13321c54493c90b2adf02ab22397b936780d2b6a05c68e8d05b3165c09798401"

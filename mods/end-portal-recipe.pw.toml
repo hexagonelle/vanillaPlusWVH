@@ -1,0 +1,13 @@
+name = "End Portal Recipe"
+filename = "endportalrecipe-1.21.1-5.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VbCjkvcq/versions/y1F1rUGH/endportalrecipe-1.21.1-5.9.jar"
+hash-format = "sha512"
+hash = "c8de24a61aef80a0b48fd9b2ef9ea82d54845abd7251542d1a2101427f3ea92be536308430f80dedb0ba01be6bf6543a6179202645209cc61ad55c214e9be599"
+
+[update]
+[update.modrinth]
+mod-id = "VbCjkvcq"
+version = "y1F1rUGH"

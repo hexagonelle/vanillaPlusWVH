@@ -1,0 +1,13 @@
+name = "Immersive Paintings"
+filename = "immersive_paintings-neoforge-1.21.1-0.8.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6txNkua3/versions/lVLFoDNI/immersive_paintings-neoforge-1.21.1-0.8.3.jar"
+hash-format = "sha512"
+hash = "9b9251d6173207f9fe95ffd3e87777a69a16929de9895d97f3eb11487bffca9c288e791dad9b5918650f47f36db46bd4a0ec81228faa98a54da05b4b82fecc2f"
+
+[update]
+[update.modrinth]
+mod-id = "6txNkua3"
+version = "lVLFoDNI"

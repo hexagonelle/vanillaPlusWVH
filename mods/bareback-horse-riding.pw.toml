@@ -1,0 +1,13 @@
+name = "Bareback Horse Riding"
+filename = "barebackhorseriding-1.21.1-2.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gc78ZRwD/versions/HknxHUb1/barebackhorseriding-1.21.1-2.6.jar"
+hash-format = "sha512"
+hash = "7c90b410b9fd9856781cade0907ee07ec21692b33f32c3e86a86dbb0235c08b551ca1514b13b5365d336802e42c005cb514a9143dd25a75a3bf50a2dc6595144"
+
+[update]
+[update.modrinth]
+mod-id = "gc78ZRwD"
+version = "HknxHUb1"

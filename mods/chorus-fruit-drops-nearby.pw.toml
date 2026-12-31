@@ -1,0 +1,13 @@
+name = "Chorus Fruit Drops Nearby"
+filename = "chorusfruitdropsnearby-1.21.1-1.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iXK7LqxS/versions/lQanTRnT/chorusfruitdropsnearby-1.21.1-1.3.jar"
+hash-format = "sha512"
+hash = "d0b489b229955ac8bdf7126aca28c9fe54df1b397a19daafad8db4f15b9d29efd272c09df586bbe9620d848c6b5b96995f419e26002f7cf4f62cecb423d324d3"
+
+[update]
+[update.modrinth]
+mod-id = "iXK7LqxS"
+version = "lQanTRnT"

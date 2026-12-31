@@ -1,0 +1,13 @@
+name = "Underground Beacons"
+filename = "undergroundbeacons-1.21.1-1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SMC0xf5E/versions/xtFqqBF0/undergroundbeacons-1.21.1-1.4.jar"
+hash-format = "sha512"
+hash = "6aadd9e1c02978e2a26a558ba94baef5949bedf37159c25a0b13b41ea0295b08e39fcfcdafc3b42a245cd2dff6bba31350691b111c1c849a47d50ab895a506a4"
+
+[update]
+[update.modrinth]
+mod-id = "SMC0xf5E"
+version = "xtFqqBF0"

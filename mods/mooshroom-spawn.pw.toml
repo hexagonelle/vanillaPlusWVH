@@ -1,0 +1,13 @@
+name = "Mooshroom Spawn"
+filename = "mooshroomspawn-1.21.1-3.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gx3OPAlS/versions/irwfDrAj/mooshroomspawn-1.21.1-3.9.jar"
+hash-format = "sha512"
+hash = "92e82216419018f605a2e5020a85847bddd1a136e0a0ebb0697f2d34e876eed4f7e7af7b8a449c9fa73ab2d2c948a3fc961277ee0b78e524c8ffec90e8edf067"
+
+[update]
+[update.modrinth]
+mod-id = "Gx3OPAlS"
+version = "irwfDrAj"

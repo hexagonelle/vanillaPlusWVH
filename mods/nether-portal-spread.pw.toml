@@ -1,0 +1,13 @@
+name = "Nether Portal Spread"
+filename = "netherportalspread-1.21.1-8.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z7UX4SHt/versions/mx00KCup/netherportalspread-1.21.1-8.9.jar"
+hash-format = "sha512"
+hash = "4525990a222fa9d0bd7bae51a695f27931bf28cd740be789483e2519d2326cf6a0a8f78a014d4ee77fd36636e165635ef210e4fe98ca05800b1eb02b94802ad6"
+
+[update]
+[update.modrinth]
+mod-id = "z7UX4SHt"
+version = "mx00KCup"

@@ -1,0 +1,13 @@
+name = "Vanilla Plus"
+author = "hexagonelle"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "aa9735683927ac037982a46442580d81845de78f5d3d00658e8af145e3b14545"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

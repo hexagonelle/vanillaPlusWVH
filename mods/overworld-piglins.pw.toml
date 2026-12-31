@@ -1,0 +1,13 @@
+name = "Overworld Piglins"
+filename = "overworldpiglins-1.21.1-1.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jKFstkn1/versions/WSHayLF0/overworldpiglins-1.21.1-1.8.jar"
+hash-format = "sha512"
+hash = "ff1d3ec7267b95be6fb2e0490bf75056d03c1d23cda6c771b9d10fea4c3fc0c804e73223e61c0aad8fe7e68cb3465e339394c9438dc619aec627b7755e74e568"
+
+[update]
+[update.modrinth]
+mod-id = "jKFstkn1"
+version = "WSHayLF0"
