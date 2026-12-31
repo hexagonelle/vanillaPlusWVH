@@ -116,6 +116,11 @@ hash = "9db88301dcd70ebccafc9b5240384e4eb13bf0554c73f5d99b2176832954872e"
 metafile = true
 
 [[files]]
+file = "mods/cit-resewn.pw.toml"
+hash = "48cec2d0e6c13c35b04f5a0085bbee213f21bce3a42856dd92141396f67b8809"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
@@ -288,11 +293,6 @@ metafile = true
 [[files]]
 file = "mods/followers-teleport-too.pw.toml"
 hash = "88b06c0daf1fdbaab20a4863cd1e02568c6c7a74bc3d41eb7e1bda93b32fda51"
-metafile = true
-
-[[files]]
-file = "mods/forge-cit.pw.toml"
-hash = "5115aa2453a30675b9048bf7862e3193b43fc543ba27c3ecdebc44dce7bce2e5"
 metafile = true
 
 [[files]]
