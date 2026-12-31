@@ -61,6 +61,11 @@ hash = "795c1a14b84b7df22555c22685f95eff0c10588c52be699039835a695df60279"
 metafile = true
 
 [[files]]
+file = "mods/be-style-wither.pw.toml"
+hash = "cdcee5e9dea8ae916d1c116c6c4ca7491285bb5649863bd1e76b4470429e7601"
+metafile = true
+
+[[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
 metafile = true
@@ -103,6 +108,11 @@ metafile = true
 [[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
+metafile = true
+
+[[files]]
+file = "mods/caelus.pw.toml"
+hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
 metafile = true
 
 [[files]]
@@ -211,8 +221,18 @@ hash = "1b82e1c400dfda938188d108d48ad3b570f3bce996be92e6b00f9b3fb2536efd"
 metafile = true
 
 [[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "9f511e824978b45d8d90244e921dafcbb9bc01d1e4aced66afac71740ffa5ff6"
+metafile = true
+
+[[files]]
 file = "mods/easy-elytra-takeoff.pw.toml"
 hash = "82d24b349486511a2e38dd95b08984edc51fa2114264dc3e0d8c60099b79ddd4"
+metafile = true
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
 
 [[files]]
@@ -671,6 +691,11 @@ hash = "35e6c13c90cd9fd313a4067ec88bc882621952a7e3497a796d4f70836859eda3"
 metafile = true
 
 [[files]]
+file = "mods/spice-of-life-valheim-reforged.pw.toml"
+hash = "c16e1be49014758e7f357283f803233903375ab94e36dd2f0d647901327524ec"
+metafile = true
+
+[[files]]
 file = "mods/spyglass-improvements.pw.toml"
 hash = "03c32079e39cf21efb8d0b5f0d24f004b9221c1455d460fdcb621821f7285239"
 metafile = true
@@ -678,6 +703,11 @@ metafile = true
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "ab6ebaed549f989a32875e4df853b5380dc6cfa00128047e4fea3924f775110e"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
 metafile = true
 
 [[files]]
