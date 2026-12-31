@@ -311,6 +311,11 @@ hash = "b40bf18d55e384abd8799b611c84a264518e4fc6aed6f49aa568a49578bae083"
 metafile = true
 
 [[files]]
+file = "mods/hellions-api.pw.toml"
+hash = "17f2fc1feb12ed8f31f943c45db4f3ef0d8cc0ec6601ab7b56f8131a9ddda974"
+metafile = true
+
+[[files]]
 file = "mods/hellions-sniffer-plus.pw.toml"
 hash = "42c608ec626131d58abd240fb6dda8265b870f648b7da0ae5689c6a5c782a651"
 metafile = true
@@ -403,6 +408,11 @@ metafile = true
 [[files]]
 file = "mods/libipn.pw.toml"
 hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
+metafile = true
+
+[[files]]
+file = "mods/libjf.pw.toml"
+hash = "154c4ee948271ee8521758eaa135b3b42ce587a555f0acb2016e8315094afd8d"
 metafile = true
 
 [[files]]
