@@ -116,11 +116,6 @@ hash = "9db88301dcd70ebccafc9b5240384e4eb13bf0554c73f5d99b2176832954872e"
 metafile = true
 
 [[files]]
-file = "mods/cit-resewn.pw.toml"
-hash = "48cec2d0e6c13c35b04f5a0085bbee213f21bce3a42856dd92141396f67b8809"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
@@ -133,11 +128,6 @@ metafile = true
 [[files]]
 file = "mods/colorful-hearts.pw.toml"
 hash = "3f6e74711a0c2677548ec3a5ef36a3fbf79b5a9f2b406aab73b1ca678fc518f9"
-metafile = true
-
-[[files]]
-file = "mods/connector.pw.toml"
-hash = "a38d72ca403e9064338be6e0cf69532768b0c1aba8f88703a8ce74c2734da522"
 metafile = true
 
 [[files]]
@@ -271,11 +261,6 @@ hash = "b5407b55aaf6beaa5d999680e6728d3bbcc08243692820b7da69cc3ee6a31af0"
 metafile = true
 
 [[files]]
-file = "mods/fabric-api.pw.toml"
-hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
-metafile = true
-
-[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
 metafile = true
@@ -301,8 +286,8 @@ hash = "88b06c0daf1fdbaab20a4863cd1e02568c6c7a74bc3d41eb7e1bda93b32fda51"
 metafile = true
 
 [[files]]
-file = "mods/forgified-fabric-api.pw.toml"
-hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
+file = "mods/forge-cit.pw.toml"
+hash = "5115aa2453a30675b9048bf7862e3193b43fc543ba27c3ecdebc44dce7bce2e5"
 metafile = true
 
 [[files]]
@@ -471,11 +456,6 @@ hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
-file = "mods/modmenu.pw.toml"
-hash = "4a33f888af603e0859359f44b068854e4148d4fba35ee0818bb977171236a805"
-metafile = true
-
-[[files]]
 file = "mods/monsters-in-the-closet.pw.toml"
 hash = "6afce08213c05a33240e980e2b92032a6a3ad25d2a54ff8e9f56b5f00d46d45d"
 metafile = true
@@ -566,11 +546,6 @@ hash = "55feab53b081fecec3f38be54fcbd3a772fd0722862df3fe7a3e0d49408808f6"
 metafile = true
 
 [[files]]
-file = "mods/penchant.pw.toml"
-hash = "24a3d2f80b3131ae3eee7088170a046c6693fd9a00b00251c7f049183b711cc3"
-metafile = true
-
-[[files]]
 file = "mods/personality.pw.toml"
 hash = "1fe435750e9ada72bd54b4d1124088e8e9f6401d7710b296b86e8030cf0098cb"
 metafile = true
@@ -578,11 +553,6 @@ metafile = true
 [[files]]
 file = "mods/placebo.pw.toml"
 hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
-metafile = true
-
-[[files]]
-file = "mods/placeholder-api.pw.toml"
-hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
 
 [[files]]
