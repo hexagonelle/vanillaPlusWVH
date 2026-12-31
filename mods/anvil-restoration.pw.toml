@@ -1,0 +1,13 @@
+name = "Anvil Restoration"
+filename = "anvilrestoration-1.21.1-2.7.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/bd8nwTGy/versions/6dIvHAwr/anvilrestoration-1.21.1-2.7.jar"
+hash-format = "sha512"
+hash = "0e6f26bf90b4356474c2684671b98a7a7177905e3a4605996493b3da25258a16f339524c64ebe3cfb6a39ff6a4be5592045741e7b6cc9bfc534d6e38574a6bb2"
+
+[update]
+[update.modrinth]
+mod-id = "bd8nwTGy"
+version = "6dIvHAwr"

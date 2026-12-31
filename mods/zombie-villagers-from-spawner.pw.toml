@@ -1,0 +1,13 @@
+name = "Zombie Villagers From Spawner"
+filename = "zombievillagersfromspawner-1.21.1-4.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/wQlT8uIq/versions/F7Hss5nN/zombievillagersfromspawner-1.21.1-4.2.jar"
+hash-format = "sha512"
+hash = "5c6b0445cb4df85a0fe61583ad9dc77839e0fe3ddcdf5dddc2d4ebf3ec4a3d56d46e61b4c32607e2208f52a8343b61c2e1af54627f0e5be4708d1db1fc5093ec"
+
+[update]
+[update.modrinth]
+mod-id = "wQlT8uIq"
+version = "F7Hss5nN"

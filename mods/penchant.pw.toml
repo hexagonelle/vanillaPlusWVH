@@ -1,0 +1,13 @@
+name = "Penchant"
+filename = "penchant-0.6.5+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BTORUTmf/versions/IgxhG2JS/penchant-0.6.5%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "b28fc0fee580fc3783f1e53ce712467081ff143f6a6ca5aab3dd25c6eef88f7112eabcc80dccdc01cbe0cd63707a058a0da5d827edc08f32807454e2d77d33a5"
+
+[update]
+[update.modrinth]
+mod-id = "BTORUTmf"
+version = "IgxhG2JS"

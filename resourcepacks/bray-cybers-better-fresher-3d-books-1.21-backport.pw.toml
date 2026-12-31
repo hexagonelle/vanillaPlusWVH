@@ -1,0 +1,13 @@
+name = "Bray & Cyber's Better, Fresher 3D Books (1.21 Backport)"
+filename = "§aBetter Fresher 3D Books 1.21 Backport v1.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3dXNCWJ4/versions/VjjU8AGD/%C2%A7aBetter%20Fresher%203D%20Books%201.21%20Backport%20v1.0.0.zip"
+hash-format = "sha512"
+hash = "211582f3568a401bf5f31d55622acd2eb450314f04b6365171ea2750d4c624b7932ffd569cc6f33a0daf686dfe0816c06a0f4a891126bff6a37e781996bbeee1"
+
+[update]
+[update.modrinth]
+mod-id = "3dXNCWJ4"
+version = "VjjU8AGD"

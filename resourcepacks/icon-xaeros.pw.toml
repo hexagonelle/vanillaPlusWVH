@@ -1,0 +1,13 @@
+name = "Icon Xaero's"
+filename = "Icon Xaero's 1.23.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LWGq2eg6/versions/y70XcN85/Icon%20Xaero%27s%201.23.zip"
+hash-format = "sha512"
+hash = "08bdf60b33a2d3e5742dfa88750fdbb0f3ab75f546af60568296add27dd28d1df1987fd7a22049017d9be41f0c08bccf1787cb40ac5207c1619f4b426ee498f6"
+
+[update]
+[update.modrinth]
+mod-id = "LWGq2eg6"
+version = "y70XcN85"

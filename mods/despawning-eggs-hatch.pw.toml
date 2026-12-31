@@ -1,0 +1,13 @@
+name = "Despawning Eggs Hatch"
+filename = "despawningeggshatch-1.21.1-5.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/iKRtwScn/versions/F5z6S8Io/despawningeggshatch-1.21.1-5.0.jar"
+hash-format = "sha512"
+hash = "c4ffe4e3acc896c671136f351ee30821b0de5e293f27fb49ab41e78f121842b0f03191d6f15bb51d27cdc9e69326411a1792aa930a62c475dc224a55192e6f33"
+
+[update]
+[update.modrinth]
+mod-id = "iKRtwScn"
+version = "F5z6S8Io"

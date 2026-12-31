@@ -1,0 +1,13 @@
+name = "Redomesticate"
+filename = "redomesticate-3.0.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4QTKALKe/versions/n66nsLWA/redomesticate-3.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "723e63770c4f1c7fe54494bfbeaaceb998be6a27e0742dc16d4813fae81ae593ade430d5eca65d52fb487feb6ab3a42dfa2e6fd9f8ac40bab3a9d0865dfc2930"
+
+[update]
+[update.modrinth]
+mod-id = "4QTKALKe"
+version = "n66nsLWA"

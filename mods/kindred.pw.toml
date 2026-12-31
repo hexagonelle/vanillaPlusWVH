@@ -1,0 +1,13 @@
+name = "Kindred"
+filename = "kindred-1.4.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6M5GinSS/versions/beWSBxlK/kindred-1.4.3.jar"
+hash-format = "sha512"
+hash = "0fc9e6134f1f02a71985db0596a9c7f08998c1f4f3d3db4b5569dd13ce46929306efbfeb8905828219d555a2786ea04a98e2782275affa8f007f3c058de7fafa"
+
+[update]
+[update.modrinth]
+mod-id = "6M5GinSS"
+version = "beWSBxlK"
