@@ -206,6 +206,11 @@ hash = "41544e8053885aee49fc3ee9136bb7c0b795b0c38bbacc40766e941eba26b95b"
 metafile = true
 
 [[files]]
+file = "mods/e4mc.pw.toml"
+hash = "1b82e1c400dfda938188d108d48ad3b570f3bce996be92e6b00f9b3fb2536efd"
+metafile = true
+
+[[files]]
 file = "mods/easy-elytra-takeoff.pw.toml"
 hash = "82d24b349486511a2e38dd95b08984edc51fa2114264dc3e0d8c60099b79ddd4"
 metafile = true
