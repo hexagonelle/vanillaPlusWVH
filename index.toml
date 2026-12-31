@@ -286,11 +286,6 @@ hash = "88b06c0daf1fdbaab20a4863cd1e02568c6c7a74bc3d41eb7e1bda93b32fda51"
 metafile = true
 
 [[files]]
-file = "mods/forge-cit.pw.toml"
-hash = "5115aa2453a30675b9048bf7862e3193b43fc543ba27c3ecdebc44dce7bce2e5"
-metafile = true
-
-[[files]]
 file = "mods/fuelgoeshere.pw.toml"
 hash = "908b1a42156f9047fa8b3d8ef078a9717655d56186e380ed937ebf3400156a9d"
 metafile = true
