@@ -1,13 +1,13 @@
 name = "Hexerei"
-filename = "hexerei-0.5.0.3.jar"
+filename = "hexerei-0.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a0021f5ef5a285fdc8f80cd30d48c913d6f0765b"
+hash = "e579914b29fe0e32bcd4935c69c2d0b3540b7f43"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6376510
+file-id = 10807811
 project-id = 548599

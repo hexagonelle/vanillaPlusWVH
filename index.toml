@@ -402,7 +402,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexerei.pw.toml"
-hash = "0ec6dad41e0e0619a06158ebc08109caa64812673e918ae8999a8946500588c1"
+hash = "68530f85cc2176ca21015be89588bcb6d5215c4877ebff76e82ae048975dcc08"
 metafile = true
 
 [[files]]
