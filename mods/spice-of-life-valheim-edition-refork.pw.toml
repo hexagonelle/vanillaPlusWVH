@@ -1,0 +1,13 @@
+name = "Spice of Life: Valheim Edition Refork"
+filename = "sol_valheim-neoforge-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kWCLdFQi/versions/xgEntXQT/sol_valheim-neoforge-1.21.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "a5d32a05048ec5a8165fc21cd82844c464388abc3268da89966dddbf412e23efe9e318aa28aa82ebff2c9a25cfc87eb1d6244e0a9ecfbfa94f2d84003deaf5f4"
+
+[update]
+[update.modrinth]
+mod-id = "kWCLdFQi"
+version = "xgEntXQT"

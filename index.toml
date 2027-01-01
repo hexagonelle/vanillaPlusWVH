@@ -456,11 +456,6 @@ hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
-file = "mods/jrftl.pw.toml"
-hash = "27e4b5adec7c73761cf3e3447657598cd45dcf3f88604ab2b4f2b160c27e2c2e"
-metafile = true
-
-[[files]]
 file = "mods/kindred.pw.toml"
 hash = "829a5a1c54dd44e6482bcae7ac143de4c09f595efd1866932e4528102ef0c656"
 metafile = true
@@ -761,8 +756,8 @@ hash = "35e6c13c90cd9fd313a4067ec88bc882621952a7e3497a796d4f70836859eda3"
 metafile = true
 
 [[files]]
-file = "mods/spice-of-life-valheim-reforged.pw.toml"
-hash = "c16e1be49014758e7f357283f803233903375ab94e36dd2f0d647901327524ec"
+file = "mods/spice-of-life-valheim-edition-refork.pw.toml"
+hash = "0339e541f5a501bf9858e5aa99590bf7caaa04c3184ba07af06c6e107829b999"
 metafile = true
 
 [[files]]
