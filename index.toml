@@ -362,7 +362,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexerei.pw.toml"
-hash = "bd496127dfae8939188c1eb6d6e77930a2f89514308169abed5d27a7b3199ac2"
+hash = "0ec6dad41e0e0619a06158ebc08109caa64812673e918ae8999a8946500588c1"
 metafile = true
 
 [[files]]
@@ -733,11 +733,6 @@ metafile = true
 [[files]]
 file = "mods/tailored-tools.pw.toml"
 hash = "8e74df455dde0558693b2f86bb9590edb672564cbb81dfe774398cbb64a76e4d"
-metafile = true
-
-[[files]]
-file = "mods/tailoredtools.pw.toml"
-hash = "d571c40559e5c42e867e3b167c51e06771f28fafba8af656624d1ac8bdf92a6b"
 metafile = true
 
 [[files]]
