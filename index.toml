@@ -121,6 +121,11 @@ hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
 metafile = true
 
 [[files]]
+file = "mods/chickensshed.pw.toml"
+hash = "b3fd927c9f50cb28c91987d081cef13ec66500868c3e679bb0b2035fb1288528"
+metafile = true
+
+[[files]]
 file = "mods/chorus-fruit-drops-nearby.pw.toml"
 hash = "1579e6ccd7185b6968b5ebffa3e696e0ea4ce959781f424f04c72fb0c5128404"
 metafile = true
