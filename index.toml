@@ -76,6 +76,11 @@ hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
 metafile = true
 
 [[files]]
+file = "mods/better-beacon-placement.pw.toml"
+hash = "56cf2ca7bf93c8fcf3391bb28e41e18ccc5775a946e03c5839269091d6476cbb"
+metafile = true
+
+[[files]]
 file = "mods/better-beds.pw.toml"
 hash = "8071f5bd344fcf5c1ecfd4dbf8830fcab70052931fdf17f372356df2e5bbb7b5"
 metafile = true
@@ -133,6 +138,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
@@ -201,6 +211,11 @@ hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
+file = "mods/customizable-elytra.pw.toml"
+hash = "fb495270ef1ca9dbbb53b84d4d7306cef03a6334402a9b85a3f72ae4477f7bd6"
+metafile = true
+
+[[files]]
 file = "mods/despawning-eggs-hatch.pw.toml"
 hash = "f909bdfa0bfcdd1cb46c4cbb1a1b2d9188bfe58206d9309faa37e0714a648983"
 metafile = true
@@ -251,6 +266,11 @@ hash = "ff029ee6fc50f2696e96cdbcc696f42e75b483c9d7b83f2b1447dcf5c865e664"
 metafile = true
 
 [[files]]
+file = "mods/emi-loot-lootjs-fix.pw.toml"
+hash = "27118fdac8fa59a25b3861f0bee505be1b3464dde3e25c6108fb4d4814df3483"
+metafile = true
+
+[[files]]
 file = "mods/emi-loot.pw.toml"
 hash = "1f7ee5ea0a84276fa059773e57e6b14c76ce1cf2954fe0b3cce938f268047c6e"
 metafile = true
@@ -263,6 +283,11 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
+file = "mods/emiffect.pw.toml"
+hash = "b53c40130b7c2f91237cf62480877414296fbea3525f2c824351c0c07f136ddb"
 metafile = true
 
 [[files]]
@@ -306,6 +331,11 @@ hash = "e5c471aaab9047178ad25e91d28240fefd7b6e48d52af4274bc53239eb1da8c6"
 metafile = true
 
 [[files]]
+file = "mods/fast-paintings.pw.toml"
+hash = "300ded2bc30f4ea5c2c0c701b4890711116890c9677b7a36435da2c14ee9b3f9"
+metafile = true
+
+[[files]]
 file = "mods/female-gender.pw.toml"
 hash = "882b7ef150e03885865ae89ff47e072058999f743d449ca96ed9a6f71d412c8d"
 metafile = true
@@ -331,6 +361,11 @@ hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
+file = "mods/forgiving-void.pw.toml"
+hash = "b3e2786cd6d151651aa8ddc6548bc8e8bb7f67a10884f9570608ea11fc1197f6"
+metafile = true
+
+[[files]]
 file = "mods/fuelgoeshere.pw.toml"
 hash = "908b1a42156f9047fa8b3d8ef078a9717655d56186e380ed937ebf3400156a9d"
 metafile = true
@@ -343,6 +378,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
+file = "mods/globalpacks.pw.toml"
+hash = "a7f2ae8ea415e95ce1a3518b66edcaf124d8903ff9101d07331f7fec92b3400f"
 metafile = true
 
 [[files]]
@@ -392,7 +432,7 @@ metafile = true
 
 [[files]]
 file = "mods/improved-village-placement.pw.toml"
-hash = "d4643e7fd8fd1227500f19e6011b33b10ef09a543adccd790345f91f3d3fcff8"
+hash = "b301b629201c22b47d9b6270698dd8dba1a689eca0c8aae26fe88c1cc4a930c6"
 metafile = true
 
 [[files]]
@@ -413,6 +453,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
+file = "mods/jrftl.pw.toml"
+hash = "27e4b5adec7c73761cf3e3447657598cd45dcf3f88604ab2b4f2b160c27e2c2e"
 metafile = true
 
 [[files]]
@@ -701,6 +746,11 @@ hash = "6a15d3998cad44c9459241f7054a5162dcfbf2965f085f8e14e7f519d1668640"
 metafile = true
 
 [[files]]
+file = "mods/sodium.pw.toml"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
 hash = "ed10b4130f778f7eac3672c3721bccdae662216dbccf8ce2515faadaeb37cb6b"
 metafile = true
@@ -766,6 +816,11 @@ hash = "01cab903b1a7f77aa4f28c7fab24e7fa09b376b18c77b487b7ba34e0afc57813"
 metafile = true
 
 [[files]]
+file = "mods/treasuredistance.pw.toml"
+hash = "0d081ab462011674df91efe39094588305c40915c79fa13c63ff9302e9ccd775"
+metafile = true
+
+[[files]]
 file = "mods/underground-beacons.pw.toml"
 hash = "8276546208026f9be3e9f7f9b6bb8c6bec4a92e3be0a23aedf9d96bc408924e4"
 metafile = true
@@ -783,6 +838,26 @@ metafile = true
 [[files]]
 file = "mods/vanillabackport.pw.toml"
 hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackportxincubationcompat.pw.toml"
+hash = "9a9aebe5e4393dbb8f8cbcd79c2b3f99c4a496e29a5d8f77c8d880da29960725"
+metafile = true
+
+[[files]]
+file = "mods/vb-compat.pw.toml"
+hash = "5e33fbf3bf6648685aaf04b416f33fade22ba486a299b4bb49d0c1ea94e2a08d"
+metafile = true
+
+[[files]]
+file = "mods/wakes-reforged.pw.toml"
+hash = "04afb8a105efddc58f91df185ff416d76c88a259e71376e37d5c68453dcd991c"
+metafile = true
+
+[[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "9b1e23b3a6d4d63b6b69f6d6fb94f3ebf781bcf1941859ede908458ce7b00e35"
 metafile = true
 
 [[files]]
@@ -853,6 +928,11 @@ metafile = true
 [[files]]
 file = "mods/yungs-bridges.pw.toml"
 hash = "9d9b074b2425fc4f19808b7d6df4a0baeae39a37e909107aaa85004df1a2d195"
+metafile = true
+
+[[files]]
+file = "mods/yungs-extras.pw.toml"
+hash = "2541b092b92a82757e5d200a6093658e20db548bb8583abad3f4506ed04e5ce6"
 metafile = true
 
 [[files]]

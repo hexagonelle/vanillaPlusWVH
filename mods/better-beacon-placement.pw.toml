@@ -1,0 +1,13 @@
+name = "Better Beacon Placement"
+filename = "betterbeaconplacement-1.21.1-3.8.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/GOKA9KZY/versions/OsHxJEpf/betterbeaconplacement-1.21.1-3.8.jar"
+hash-format = "sha512"
+hash = "c25a4b53eb001bc1fc7fd60fd070e9e5eb5e5f320625bb340fb3acf50d28eafacdbdb37eaa9e3ef7aaa5d9b8cdb64e51e65be0e6c508a302265cd72b919c0aa8"
+
+[update]
+[update.modrinth]
+mod-id = "GOKA9KZY"
+version = "OsHxJEpf"
