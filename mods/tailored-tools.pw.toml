@@ -1,0 +1,13 @@
+name = "Tailored Tools"
+filename = "tailoredtools-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1339e789f32bc0d9086b29cbb4a8e3f2f05efcb2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10804897
+project-id = 1908089

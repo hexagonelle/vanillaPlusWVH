@@ -731,6 +731,11 @@ hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
 metafile = true
 
 [[files]]
+file = "mods/tailored-tools.pw.toml"
+hash = "8e74df455dde0558693b2f86bb9590edb672564cbb81dfe774398cbb64a76e4d"
+metafile = true
+
+[[files]]
 file = "mods/tailoredtools.pw.toml"
 hash = "d571c40559e5c42e867e3b167c51e06771f28fafba8af656624d1ac8bdf92a6b"
 metafile = true
