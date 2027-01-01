@@ -1,0 +1,13 @@
+name = "Apple Saplings"
+filename = "applesaplings-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LTFeBguF/versions/mp3t0yAa/applesaplings-1.0.2.jar"
+hash-format = "sha512"
+hash = "d99d070f2caae31140e653081e4b2319eb5e031f6681a94007d9c7dc36f6c2d11f84f616a943f1db1e6bc91df39733415be2904a0e1ded3a868731181ea1705b"
+
+[update]
+[update.modrinth]
+mod-id = "LTFeBguF"
+version = "mp3t0yAa"
