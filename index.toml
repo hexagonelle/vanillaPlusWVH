@@ -196,6 +196,11 @@ hash = "b65ee01fec17228645121952de6dec75053b0b4c59a8c8036d6fa7829819f3f9"
 metafile = true
 
 [[files]]
+file = "mods/creeper-firework.pw.toml"
+hash = "ec76dcf3224a206fae2792c7b4e99165cd1e35fbf25c6683d8ca49fc9ce8250c"
+metafile = true
+
+[[files]]
 file = "mods/critters-and-companions.pw.toml"
 hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
 metafile = true
