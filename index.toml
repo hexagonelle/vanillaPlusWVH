@@ -1,6 +1,78 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/betterdays-client.toml"
+hash = "730b13a15e01a03825fc40477758799ed8801c783d9cf829867c43c1b08f7ad9"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "c8dfca023719f347318d13f6edc75f3649ffb4ec3c7841f779f0e6c99cfc77b0"
+
+[[files]]
+file = "config/redomesticate.json"
+hash = "43da54fd67c181bb6145ae1bd8fa82a0fd8790c9243fbf4fb99b3a3dee0cfd99"
+
+[[files]]
+file = "config/sol_valheim_reforged-client.toml"
+hash = "186a2c48d397f45cd95e38aa5f7f8d9cd4557cbfdf29e290d2e8c476b44a1e7b"
+
+[[files]]
+file = "config/sophisticatedcore-client.toml"
+hash = "6a39859eab9603a87507e31a16bc97be7d1149496f61f6beda5dc0fe86dc8464"
+
+[[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/baby_charcoal.png"
+hash = "2ee147fd6434e0bc4ae7ef1bb9ac5bc7d8b648e0bbb54b4a8223415613257bfb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/baby_coal.png"
+hash = "c10cf783d704e45eced819e4a71eace1ad10505e34feb87e7eba98c63bcedefc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/enchanted_recall_gem.png"
+hash = "39ccad9b152db0e6995f6bd76b29d43ea6df81d60a39f7b13a4b670b8edd52e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/recall_gem.png"
+hash = "39ccad9b152db0e6995f6bd76b29d43ea6df81d60a39f7b13a4b670b8edd52e6"
+
+[[files]]
+file = "kubejs/client_scripts/main.js"
+hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+
+[[files]]
+file = "kubejs/config/client.json"
+hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
+
+[[files]]
+file = "kubejs/config/common.json"
+hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
+
+[[files]]
+file = "kubejs/config/web_server.json"
+hash = "4917f6af509a0547b0bea2798b0b6104d1da9500e03a3e46715ec03881d767ee"
+
+[[files]]
+file = "kubejs/server_scripts/custom-babycoal.js"
+hash = "a91c2cd1b93c470194fcdfc06982ecb041e6606f059ca7bd81942d3c8e7c8cb9"
+
+[[files]]
+file = "kubejs/server_scripts/custum-recall_gem1.21.js"
+hash = "0ebf229b844debe876a541f8d24079312e71552c48b12a03b03c966a97dd330f"
+
+[[files]]
+file = "kubejs/startup_scripts/custom-babycoal.js"
+hash = "400850016c69ade9f0384cf811f39a5323729e56fc5c4449d893576181653968"
+
+[[files]]
+file = "kubejs/startup_scripts/recall_gem_startup1.21.js"
+hash = "6042911516b6a6792bb2062089b4dc173e6174bd62e87da73964e5e2eeb5036b"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
@@ -68,6 +140,11 @@ metafile = true
 [[files]]
 file = "mods/be-style-wither.pw.toml"
 hash = "cdcee5e9dea8ae916d1c116c6c4ca7491285bb5649863bd1e76b4470429e7601"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
@@ -476,6 +553,11 @@ hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
 file = "mods/lamb-lanterns.pw.toml"
 hash = "5633c9f1d347b6b90c7ece3b31a8783cf58e9e3b7df3cf6835286d6fc440aadf"
 metafile = true
@@ -718,6 +800,11 @@ metafile = true
 [[files]]
 file = "mods/responsiveshields.pw.toml"
 hash = "6085325b661e439e982a471eddc3a390918db9be3dcd198e6faeb33f6d9aaff0"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
